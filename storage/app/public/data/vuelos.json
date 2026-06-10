@@ -1,302 +1,38 @@
 [
   {
     "id": 1,
-    "nro_vuelo": "AR1500",
+    "codigo_vuelo": "AR-1740",
+    "origen": "CNQ",
+    "destino": "AEP",
+    "fecha_salida": "2026-07-15 10:00:00",
+    "fecha_llegada": "2026-07-15 11:30:00",
+    "precio": 185000.00,
+    "avion_id": 1,
+    "distancia_km": 800,
     "aerolinea": "Aerolíneas Argentinas",
-    "origen": "Corrientes",
-    "destino": "CABA",
-    "salida": "2026-05-15 08:30",
-    "precio": 45000,
-    "asientos_disponibles": 12
+    "asientos": [
+      { "id": 1, "name": "1A", "clase": "Ejecutiva" },
+      { "id": 2, "name": "1B", "clase": "Ejecutiva" },
+      { "id": 3, "name": "3A", "clase": "Económica" },
+      { "id": 4, "name": "3B", "clase": "Económica" },
+      { "id": 5, "name": "3C", "clase": "Económica" }
+    ]
   },
   {
     "id": 2,
-    "nro_vuelo": "AR1504",
-    "aerolinea": "Aerolíneas Argentinas",
-    "origen": "Corrientes",
-    "destino": "CABA",
-    "salida": "2026-05-15 13:20",
-    "precio": 48500,
-    "asientos_disponibles": 8
-  },
-  {
-    "id": 3,
-    "nro_vuelo": "WJ2240",
-    "aerolinea": "JetSmart",
-    "origen": "Corrientes",
-    "destino": "Buenos Aires",
-    "salida": "2026-05-15 15:45",
-    "precio": 32000,
-    "asientos_disponibles": 5
-  },
-  {
-    "id": 4,
-    "nro_vuelo": "FO5010",
-    "aerolinea": "FlyBondi",
-    "origen": "Corrientes",
-    "destino": "CABA",
-    "salida": "2026-05-15 21:10",
-    "precio": 29000,
-    "asientos_disponibles": 22
-  },
-  {
-    "id": 5,
-    "nro_vuelo": "AR1700",
-    "aerolinea": "Aerolíneas Argentinas",
-    "origen": "Resistencia",
-    "destino": "CABA",
-    "salida": "2026-05-15 09:00",
-    "precio": 44000,
-    "asientos_disponibles": 15
-  },
-  {
-    "id": 6,
-    "nro_vuelo": "WJ2250",
-    "aerolinea": "JetSmart",
-    "origen": "CABA",
-    "destino": "Córdoba",
-    "salida": "2026-05-15 10:30",
-    "precio": 35000,
-    "asientos_disponibles": 10
-  },
-  {
-    "id": 7,
-    "nro_vuelo": "FO5200",
-    "aerolinea": "FlyBondi",
-    "origen": "CABA",
-    "destino": "Mendoza",
-    "salida": "2026-05-15 07:15",
-    "precio": 38000,
-    "asientos_disponibles": 14
-  },
-  {
-    "id": 8,
-    "nro_vuelo": "AR1800",
-    "aerolinea": "Aerolíneas Argentinas",
-    "origen": "CABA",
-    "destino": "Bariloche",
-    "salida": "2026-05-15 06:00",
-    "precio": 72000,
-    "asientos_disponibles": 4
-  },
-  {
-    "id": 9,
-    "nro_vuelo": "WJ3400",
-    "aerolinea": "JetSmart",
-    "origen": "CABA",
-    "destino": "Iguazú",
-    "salida": "2026-05-15 11:15",
-    "precio": 42000,
-    "asientos_disponibles": 18
-  },
-  {
-    "id": 10,
-    "nro_vuelo": "FO5420",
-    "aerolinea": "FlyBondi",
-    "origen": "CABA",
-    "destino": "Salta",
-    "salida": "2026-05-15 14:00",
-    "precio": 39500,
-    "asientos_disponibles": 30
-  },
-  {
-    "id": 11,
-    "nro_vuelo": "AR1450",
-    "aerolinea": "Aerolíneas Argentinas",
-    "origen": "Córdoba",
-    "destino": "Mendoza",
-    "salida": "2026-05-15 18:20",
-    "precio": 31000,
-    "asientos_disponibles": 20
-  },
-  {
-    "id": 12,
-    "nro_vuelo": "WJ2001",
-    "aerolinea": "JetSmart",
-    "origen": "Mendoza",
-    "destino": "CABA",
-    "salida": "2026-05-15 09:45",
-    "precio": 36500,
-    "asientos_disponibles": 11
-  },
-  {
-    "id": 13,
-    "nro_vuelo": "AR1882",
-    "aerolinea": "Aerolíneas Argentinas",
-    "origen": "CABA",
-    "destino": "Ushuaia",
-    "salida": "2026-05-15 05:30",
-    "precio": 95000,
-    "asientos_disponibles": 3
-  },
-  {
-    "id": 14,
-    "nro_vuelo": "FO5900",
-    "aerolinea": "FlyBondi",
-    "origen": "Salta",
-    "destino": "CABA",
-    "salida": "2026-05-15 22:30",
-    "precio": 34000,
-    "asientos_disponibles": 40
-  },
-  {
-    "id": 15,
-    "nro_vuelo": "AR1600",
-    "aerolinea": "Aerolíneas Argentinas",
-    "origen": "Iguazú",
-    "destino": "CABA",
-    "salida": "2026-05-15 19:10",
-    "precio": 49000,
-    "asientos_disponibles": 7
-  },
-  {
-    "id": 16,
-    "nro_vuelo": "WJ2900",
-    "aerolinea": "JetSmart",
-    "origen": "Neuquén",
-    "destino": "CABA",
-    "salida": "2026-05-15 12:00",
-    "precio": 41000,
-    "asientos_disponibles": 15
-  },
-  {
-    "id": 17,
-    "nro_vuelo": "AR1510",
-    "aerolinea": "Aerolíneas Argentinas",
-    "origen": "Posadas",
-    "destino": "CABA",
-    "salida": "2026-05-15 10:00",
-    "precio": 46000,
-    "asientos_disponibles": 9
-  },
-  {
-    "id": 18,
-    "nro_vuelo": "FO5100",
-    "aerolinea": "FlyBondi",
-    "origen": "CABA",
-    "destino": "Neuquén",
-    "salida": "2026-05-15 08:50",
-    "precio": 37000,
-    "asientos_disponibles": 25
-  },
-  {
-    "id": 19,
-    "nro_vuelo": "AR1840",
-    "aerolinea": "Aerolíneas Argentinas",
-    "origen": "CABA",
-    "destino": "El Calafate",
-    "salida": "2026-05-15 07:40",
-    "precio": 88000,
-    "asientos_disponibles": 6
-  },
-  {
-    "id": 20,
-    "nro_vuelo": "WJ3150",
-    "aerolinea": "JetSmart",
-    "origen": "CABA",
-    "destino": "Tucumán",
-    "salida": "2026-05-15 16:30",
-    "precio": 33500,
-    "asientos_disponibles": 14
-  },
-  {
-    "id": 21,
-    "nro_vuelo": "AR1200",
-    "aerolinea": "Aerolíneas Argentinas",
-    "origen": "Rosario",
-    "destino": "CABA",
-    "salida": "2026-05-15 11:20",
-    "precio": 28000,
-    "asientos_disponibles": 18
-  },
-  {
-    "id": 22,
-    "nro_vuelo": "FO5500",
-    "aerolinea": "FlyBondi",
-    "origen": "Córdoba",
-    "destino": "Bariloche",
-    "salida": "2026-05-15 10:15",
-    "precio": 54000,
-    "asientos_disponibles": 10
-  },
-  {
-    "id": 23,
-    "nro_vuelo": "AR1900",
-    "aerolinea": "Aerolíneas Argentinas",
-    "origen": "San Juan",
-    "destino": "CABA",
-    "salida": "2026-05-15 15:00",
-    "precio": 52000,
-    "asientos_disponibles": 12
-  },
-  {
-    "id": 24,
-    "nro_vuelo": "WJ2120",
-    "aerolinea": "JetSmart",
-    "origen": "Salta",
-    "destino": "Iguazú",
-    "salida": "2026-05-15 09:10",
-    "precio": 47000,
-    "asientos_disponibles": 6
-  },
-  {
-    "id": 25,
-    "nro_vuelo": "FO5820",
-    "aerolinea": "FlyBondi",
-    "origen": "CABA",
-    "destino": "Corrientes",
-    "salida": "2026-05-15 18:40",
-    "precio": 31500,
-    "asientos_disponibles": 19
-  },
-  {
-    "id": 26,
-    "nro_vuelo": "AR1740",
-    "aerolinea": "Aerolíneas Argentinas",
-    "origen": "CABA",
-    "destino": "Jujuy",
-    "salida": "2026-05-15 12:50",
-    "precio": 58000,
-    "asientos_disponibles": 5
-  },
-  {
-    "id": 27,
-    "nro_vuelo": "WJ2300",
-    "aerolinea": "JetSmart",
-    "origen": "CABA",
-    "destino": "Comodoro Rivadavia",
-    "salida": "2026-05-15 20:15",
-    "precio": 64000,
-    "asientos_disponibles": 22
-  },
-  {
-    "id": 28,
-    "nro_vuelo": "AR1890",
-    "aerolinea": "Aerolíneas Argentinas",
-    "origen": "Ushuaia",
-    "destino": "El Calafate",
-    "salida": "2026-05-15 14:30",
-    "precio": 41000,
-    "asientos_disponibles": 14
-  },
-  {
-    "id": 29,
-    "nro_vuelo": "FO5300",
-    "aerolinea": "FlyBondi",
-    "origen": "Mendoza",
-    "destino": "Córdoba",
-    "salida": "2026-05-15 11:00",
-    "precio": 27500,
-    "asientos_disponibles": 32
-  },
-  {
-    "id": 30,
-    "nro_vuelo": "AR1506",
-    "aerolinea": "Aerolíneas Argentinas",
-    "origen": "Corrientes",
-    "destino": "CABA",
-    "salida": "2026-05-15 23:45",
-    "precio": 43000,
-    "asientos_disponibles": 25
+    "codigo_vuelo": "FO-5240",
+    "origen": "CNQ",
+    "destino": "AEP",
+    "fecha_salida": "2026-07-15 18:30:00",
+    "fecha_llegada": "2026-07-15 20:00:00",
+    "precio": 152000.00,
+    "avion_id": 2,
+    "distancia_km": 800,
+    "aerolinea": "Flybondi",
+    "asientos": [
+      { "id": 6, "name": "1A", "clase": "Económica" },
+      { "id": 7, "name": "1B", "clase": "Económica" },
+      { "id": 8, "name": "2A", "clase": "Económica" }
+    ]
   }
 ]

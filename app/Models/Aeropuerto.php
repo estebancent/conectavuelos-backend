@@ -3,9 +3,13 @@
 namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
-
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Illuminate\Database\Eloquent\Relations\BelongsTo;
 class Aeropuerto extends Model
 {
+
+   use HasFactory; // ◄--- 2. AGREGÁ ESTA LÍNEA ADENTRO DE LA CLASE
+
     protected $table = 'aeropuertos';
 
     // Avisamos que la PK no es "id"

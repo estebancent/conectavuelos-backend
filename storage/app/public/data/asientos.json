@@ -1,0 +1,303 @@
+{
+  "Boeing 737": {
+    "configuracion": "3-3",
+    "filas": [
+      {
+        "numero_fila": 1,
+        "asientos": [
+          { "name": "1A", "fila": 1, "letra": "A", "clase": "Business", "disponible": true },
+          { "name": "1B", "fila": 1, "letra": "B", "clase": "Business", "disponible": true },
+          { "name": "1C", "fila": 1, "letra": "C", "clase": "Business", "disponible": false },
+          { "name": "1D", "fila": 1, "letra": "D", "clase": "Business", "disponible": true },
+          { "name": "1E", "fila": 1, "letra": "E", "clase": "Business", "disponible": true },
+          { "name": "1F", "fila": 1, "letra": "F", "clase": "Business", "disponible": false }
+        ]
+      },
+      {
+        "numero_fila": 2,
+        "asientos": [
+          { "name": "2A", "fila": 2, "letra": "A", "clase": "Business", "disponible": true },
+          { "name": "2B", "fila": 2, "letra": "B", "clase": "Business", "disponible": true },
+          { "name": "2C", "fila": 2, "letra": "C", "clase": "Business", "disponible": true },
+          { "name": "2D", "fila": 2, "letra": "D", "clase": "Business", "disponible": true },
+          { "name": "2E", "fila": 2, "letra": "E", "clase": "Business", "disponible": true },
+          { "name": "2F", "fila": 2, "letra": "F", "clase": "Business", "disponible": true }
+        ]
+      },
+      {
+        "numero_fila": 3,
+        "asientos": [
+          { "name": "3A", "fila": 3, "letra": "A", "clase": "Económica", "disponible": true },
+          { "name": "3B", "fila": 3, "letra": "B", "clase": "Económica", "disponible": true },
+          { "name": "3C", "fila": 3, "letra": "C", "clase": "Económica", "disponible": true },
+          { "name": "3D", "fila": 3, "letra": "D", "clase": "Económica", "disponible": true },
+          { "name": "3E", "fila": 3, "letra": "E", "clase": "Económica", "disponible": true },
+          { "name": "3F", "fila": 3, "letra": "F", "clase": "Económica", "disponible": true }
+        ]
+      },
+
+         {
+          "numero_fila": 4,
+          "asientos": [
+             { "name": "4A", "fila": 4, "letra": "A", "clase": "Económica", "disponible": true },
+             { "name": "4B", "fila": 4, "letra": "B", "clase": "Económica", "disponible": true },
+             { "name": "4C", "fila": 4, "letra": "C", "clase": "Económica", "disponible": true },
+             { "name": "4D", "fila": 4, "letra": "D", "clase": "Económica", "disponible": true },
+             { "name": "4E", "fila": 4, "letra": "E", "clase": "Económica", "disponible": true },
+             { "name": "4F", "fila": 4, "letra": "F", "clase": "Económica", "disponible": true }
+          ]
+         },
+         {
+          "numero_fila": 5,
+          "asientos": [
+             { "name": "5A", "fila": 5, "letra": "A", "clase": "Económica", "disponible": true },
+             { "name": "5B", "fila": 5, "letra": "B", "clase": "Económica", "disponible": true },
+             { "name": "5C", "fila": 5, "letra": "C", "clase": "Económica", "disponible": true },
+             { "name": "5D", "fila": 5, "letra": "D", "clase": "Económica", "disponible": true },
+             { "name": "5E", "fila": 5, "letra": "E", "clase": "Económica", "disponible": true },
+             { "name": "5F", "fila": 5, "letra": "F", "clase": "Económica", "disponible": true }
+          ]
+         },
+            {
+            "numero_fila": 6,
+            "asientos": [
+                { "name": "6A", "fila": 6, "letra": "A", "clase": "Económica", "disponible": true },
+                { "name": "6B", "fila": 6, "letra": "B", "clase": "Económica", "disponible": true },
+                { "name": "6C", "fila": 6, "letra": "C", "clase": "Económica", "disponible": true },
+                { "name": "6D", "fila": 6, "letra": "D", "clase": "Económica", "disponible": true },
+                { "name": "6E", "fila": 6, "letra": "E", "clase": "Económica", "disponible": true },
+                { "name": "6F", "fila": 6, "letra": "F", "clase": "Económica", "disponible": true }
+            ]
+            },
+            {
+            "numero_fila": 7,
+            "asientos": [
+                { "name": "7A", "fila": 7, "letra": "A", "clase": "Económica", "disponible": true },
+                { "name": "7B", "fila": 7, "letra": "B", "clase": "Económica", "disponible": true },
+                { "name": "7C", "fila": 7, "letra": "C", "clase": "Económica", "disponible": true },
+                { "name": "7D", "fila": 7, "letra": "D", "clase": "Económica", "disponible": true },
+                { "name": "7E", "fila": 7, "letra": "E", "clase": "Económica", "disponible": true },
+                { "name": "7F", "fila": 7, "letra": "F", "clase": "Económica", "disponible": true }
+            ]
+            },
+            {
+            "numero_fila": 8,
+            "asientos": [
+                { "name": "8A", "fila": 8, "letra": "A", "clase": "Económica", "disponible": true },
+                { "name": "8B", "fila": 8, "letra": "B", "clase": "Económica", "disponible": true },
+                { "name": "8C", "fila": 8, "letra": "C", "clase": "Económica", "disponible": true },
+                { "name": "8D", "fila": 8, "letra": "D", "clase": "Económica", "disponible": true },
+                { "name": "8E", "fila": 8, "letra": "E", "clase": "Económica", "disponible": true },
+                { "name": "8F", "fila": 8, "letra": "F", "clase": "Económica", "disponible": true }
+            ]
+            }
+    ]
+  },
+  "Embraer E190": {
+    "configuracion": "2-2",
+    "filas": [
+      {
+        "numero_fila": 1,
+        "asientos": [
+          { "name": "1A", "fila": 1, "letra": "A", "clase": "Business", "disponible": true },
+          { "name": "1B", "fila": 1, "letra": "B", "clase": "Business", "disponible": true },
+          { "name": "1C", "fila": 1, "letra": "C", "clase": "Business", "disponible": false },
+          { "name": "1D", "fila": 1, "letra": "D", "clase": "Business", "disponible": true }
+        ]
+      },
+      {
+        "numero_fila": 2,
+        "asientos": [
+          { "name": "2A", "fila": 2, "letra": "A", "clase": "Económica", "disponible": true },
+          { "name": "2B", "fila": 2, "letra": "B", "clase": "Económica", "disponible": true },
+          { "name": "2C", "fila": 2, "letra": "C", "clase": "Económica", "disponible": true },
+          { "name": "2D", "fila": 2, "letra": "D", "clase": "Económica", "disponible": true }
+        ]
+      },
+      {
+        "numero_fila": 3,
+        "asientos": [
+          { "name": "3A", "fila": 3, "letra": "A", "clase": "Económica", "disponible": true },
+          { "name": "3B", "fila": 3, "letra": "B", "clase": "Económica", "disponible": true },
+          { "name": "3C", "fila": 3, "letra": "C", "clase": "Económica", "disponible": true },
+          { "name": "3D", "fila": 3, "letra": "D", "clase": "Económica", "disponible": true }
+        ]
+      },
+      {
+        "numero_fila": 4,
+        "asientos": [
+          { "name": "4A", "fila": 4, "letra": "A", "clase": "Económica", "disponible": true },
+          { "name": "4B", "fila": 4, "letra": "B", "clase": "Económica", "disponible": true },
+          { "name": "4C", "fila": 4, "letra": "C", "clase": "Económica", "disponible": true },
+          { "name": "4D", "fila": 4, "letra": "D", "clase": "Económica", "disponible": true }
+        ]
+      },
+      {
+        "numero_fila": 5,
+        "asientos": [
+          { "name": "5A", "fila": 5, "letra": "A", "clase": "Económica", "disponible": true },
+          { "name": "5B", "fila": 5, "letra": "B", "clase": "Económica", "disponible": true },
+          { "name": "5C", "fila": 5, "letra": "C", "clase": "Económica", "disponible": true },
+          { "name": "5D", "fila": 5, "letra": "D", "clase": "Económica", "disponible": true }
+        ]
+      },
+        {
+            "numero_fila": 6,
+            "asientos": [
+            { "name": "6A", "fila": 6, "letra": "A", "clase": "Económica", "disponible": true },
+            { "name": "6B", "fila": 6, "letra": "B", "clase": "Económica", "disponible": true },
+            { "name": "6C", "fila": 6, "letra": "C", "clase": "Económica", "disponible": true },
+            { "name": "6D", "fila": 6, "letra": "D", "clase": "Económica", "disponible": true }
+            ]
+        },
+        {
+            "numero_fila": 7,
+            "asientos": [
+            { "name": "7A", "fila": 7, "letra": "A", "clase": "Económica", "disponible": true },
+            { "name": "7B", "fila": 7, "letra": "B", "clase": "Económica", "disponible": true },
+            { "name": "7C", "fila": 7, "letra": "C", "clase": "Económica", "disponible": true },
+            { "name": "7D", "fila": 7, "letra": "D", "clase": "Económica", "disponible": true }
+            ]
+         },
+            {
+                "numero_fila": 8,
+                "asientos": [
+                { "name": "8A", "fila": 8, "letra": "A", "clase": "Económica", "disponible": true },
+                { "name": "8B", "fila": 8, "letra": "B", "clase": "Económica", "disponible": true },
+                { "name": "8C", "fila": 8, "letra": "C", "clase": "Económica", "disponible": true },
+                { "name": "8D", "fila": 8, "letra": "D", "clase": "Económica", "disponible": true }
+                ]
+            },
+            {
+                "numero_fila": 9,
+                "asientos": [
+                { "name": "9A", "fila": 9, "letra": "A", "clase": "Económica", "disponible": true },
+                { "name": "9B", "fila": 9, "letra": "B", "clase": "Económica", "disponible": true },
+                { "name": "9C", "fila": 9, "letra": "C", "clase": "Económica", "disponible": true },
+                { "name": "9D", "fila": 9, "letra": "D", "clase": "Económica", "disponible": true }
+                ]
+             },
+                {
+                    "numero_fila": 10,
+                    "asientos": [
+                    { "name": "10A", "fila": 10, "letra": "A", "clase": "Económica", "disponible": true },
+                    { "name": "10B", "fila": 10, "letra": "B", "clase": "Económica", "disponible": true },
+                    { "name": "10C", "fila": 10, "letra": "C", "clase": "Económica", "disponible": true },
+                    { "name": "10D", "fila": 10, "letra": "D", "clase": "Económica", "disponible": true }
+                    ]
+                },
+                {
+                    "numero_fila": 11,
+                    "asientos": [
+                    { "name": "11A", "fila": 11, "letra": "A", "clase": "Económica", "disponible": true },
+                    { "name": "11B", "fila": 11, "letra": "B", "clase": "Económica", "disponible": true },
+                    { "name": "11C", "fila": 11, "letra": "C", "clase": "Económica", "disponible": true },
+                    { "name": "11D", "fila": 11, "letra": "D", "clase": "Económica", "disponible": true }
+                    ]
+                },
+                {
+                    "numero_fila": 12,
+                    "asientos": [
+                    { "name": "12A", "fila": 12, "letra": "A", "clase": "Económica", "disponible": true },
+                    { "name": "12B", "fila": 12, "letra": "B", "clase": "Económica", "disponible": true },
+                    { "name": "12C", "fila": 12, "letra": "C", "clase": "Económica", "disponible": true },
+                    { "name": "12D", "fila": 12, "letra": "D", "clase": "Económica", "disponible": true }
+                    ]
+                },
+                {
+                    "numero_fila": 13,
+                    "asientos": [
+                    { "name": "13A", "fila": 13, "letra": "A", "clase": "Económica", "disponible": true },
+                    { "name": "13B", "fila": 13, "letra": "B", "clase": "Económica", "disponible": true },
+                    { "name": "13C", "fila": 13, "letra": "C", "clase": "Económica", "disponible": true },
+                    { "name": "13D", "fila": 13, "letra": "D", "clase": "Económica", "disponible": true }
+                    ]
+                },
+                {
+                    "numero_fila": 14,
+                    "asientos": [
+                    { "name": "14A", "fila": 14, "letra": "A", "clase": "Económica", "disponible": true },
+                    { "name": "14B", "fila": 14, "letra": "B", "clase": "Económica", "disponible": true },
+                    { "name": "14C", "fila": 14, "letra": "C", "clase": "Económica", "disponible": true },
+                    { "name": "14D", "fila": 14, "letra": "D", "clase": "Económica", "disponible": true }
+                    ]
+                },
+                {
+                    "numero_fila": 15,
+                    "asientos": [
+                    { "name": "15A", "fila": 15, "letra": "A", "clase": "Económica", "disponible": true },
+                    { "name": "15B", "fila": 15, "letra": "B", "clase": "Económica", "disponible": true },
+                    { "name": "15C", "fila": 15, "letra": "C", "clase": "Económica", "disponible": true },
+                    { "name": "15D", "fila": 15, "letra": "D", "clase": "Económica", "disponible": true }
+                    ]
+                },
+                {
+                    "numero_fila": 16,
+                    "asientos": [
+                    { "name": "16A", "fila": 16, "letra": "A", "clase": "Económica", "disponible": true },
+                    { "name": "16B", "fila": 16, "letra": "B", "clase": "Económica", "disponible": true },
+                    { "name": "16C", "fila": 16, "letra": "C", "clase": "Económica", "disponible": true },
+                    { "name": "16D", "fila": 16, "letra": "D", "clase": "Económica", "disponible": true }
+                    ]
+                },
+                {
+                    "numero_fila": 17,
+                    "asientos": [
+                    { "name": "17A", "fila": 17, "letra": "A", "clase": "Económica", "disponible": true },
+                    { "name": "17B", "fila": 17, "letra": "B", "clase": "Económica", "disponible": true },
+                    { "name": "17C", "fila": 17, "letra": "C", "clase": "Económica", "disponible": true },
+                    { "name": "17D", "fila": 17, "letra": "D", "clase": "Económica", "disponible": true }
+                    ]
+                }
+    ]
+  },
+  "Airbus A320": {
+    "configuracion": "3-3",
+    "filas": [
+      {
+        "numero_fila": 1,
+        "asientos": [
+          { "name": "1A", "fila": 1, "letra": "A", "clase": "Económica", "disponible": true },
+          { "name": "1B", "fila": 1, "letra": "B", "clase": "Económica", "disponible": false },
+          { "name": "1C", "fila": 1, "letra": "C", "clase": "Económica", "disponible": true },
+          { "name": "1D", "fila": 1, "letra": "D", "clase": "Económica", "disponible": true },
+          { "name": "1E", "fila": 1, "letra": "E", "clase": "Económica", "disponible": true },
+          { "name": "1F", "fila": 1, "letra": "F", "clase": "Económica", "disponible": true }
+        ]
+      },
+      {
+        "numero_fila": 2,
+        "asientos": [
+          { "name": "2A", "fila": 2, "letra": "A", "clase": "Económica", "disponible": true },
+          { "name": "2B", "fila": 2, "letra": "B", "clase": "Económica", "disponible": true },
+          { "name": "2C", "fila": 2, "letra": "C", "clase": "Económica", "disponible": true },
+          { "name": "2D", "fila": 2, "letra": "D", "clase": "Económica", "disponible": true },
+          { "name": "2E", "fila": 2, "letra": "E", "clase": "Económica", "disponible": true },
+          { "name": "2F", "fila": 2, "letra": "F", "clase": "Económica", "disponible": true }
+        ]
+      },
+        {
+            "numero_fila": 3,
+            "asientos": [
+            { "name": "3A", "fila": 3, "letra": "A", "clase": "Económica", "disponible": true },
+            { "name": "3B", "fila": 3, "letra": "B", "clase": "Económica", "disponible": true },
+            { "name": "3C", "fila": 3, "letra": "C", "clase": "Económica", "disponible": true },
+            { "name": "3D", "fila": 3, "letra": "D", "clase": "Económica", "disponible": true },
+            { "name": "3E", "fila": 3, "letra": "E", "clase": "Económica", "disponible": true },
+            { "name": "3F", "fila": 3, "letra": "F", "clase": "Económica", "disponible": true }
+            ]
+         },
+            {
+                "numero_fila": 4,
+                "asientos": [
+                { "name": "4A", "fila": 4, "letra": "A", "clase": "Económica", "disponible": true },
+                { "name": "4B", "fila": 4, "letra": "B", "clase": "Económica", "disponible": true },
+                { "name": "4C", "fila": 4, "letra": "C", "clase": "Económica", "disponible": true },
+                { "name": "4D", "fila": 4, "letra": "D", "clase": "Económica", "disponible": true },
+                { "name": "4E", "fila": 4, "letra": "E", "clase": "Económica", "disponible": true },
+                { "name": "4F", "fila": 4, "letra": "F", "clase": "Económica", "disponible": true }
+                ]
+            }
+    ]
+  }
+}

@@ -5,14 +5,16 @@ namespace App\Http\Controllers\Api;
 use App\Http\Controllers\Controller;
 use Illuminate\Http\Request;
 use App\Models\User;
+use App\Models\Reserva;
 use Illuminate\Support\Facades\Hash;
+use Illuminate\Support\Facades\DB;
 class UserController extends Controller
 {
     /**
      * Display a listing of the resource.
      */
 public function index()
-{   
+{
     // ✅ Usando el método del modelo
     if (!auth()->user()->isAdmin()) {
         return response()->json(['message' => 'No autorizado'], 403);
@@ -53,7 +55,7 @@ public function index()
      * Display the specified resource.
      */
    public function show($id)
-{    
+{
     if (auth()->user()->role->name !== 'admin') {
         return response()->json(['message' => 'No autorizado'], 403);
     }
@@ -130,5 +132,53 @@ public function toggleActive($id)
         'message' => 'Estado actualizado',
         'is_active' => $user->is_active
     ]);
+}
+
+public function misReservas(Request $request) {
+    // 1. Obtenemos dinámicamente el id de la persona logueada mediante Sanctum
+    $idPersona = $request->user()->persona_id;
+
+    $compras = Reserva::with(['pasajes.vuelos', 'pasajes.persona', 'pago', 'persona'])
+        ->where('persona_id', $idPersona)
+        ->orderBy('fecha_reserva', 'desc')
+        ->get();
+
+    // 2. Inyección segura dentro del objeto PIVOT nativo de cada vuelo
+    foreach ($compras as $reserva) {
+        if ($reserva->pasajes) {
+            foreach ($reserva->pasajes as $pasaje) {
+                if ($pasaje->vuelos) {
+                    foreach ($pasaje->vuelos as $vuelo) {
+
+                        // Buscamos en la tabla intermedia pasaje_vuelo el asiento_id real
+                        $pivotData = DB::table('pasaje_vuelo')
+                            ->where('pasaje_id', $pasaje->id)
+                            ->where('vuelo_id', $vuelo->id)
+                            ->first();
+
+                        if ($pivotData && $pivotData->asiento_id) {
+                            // Buscamos el nombre del asiento y su clase usando nombres reales de columnas (clases.name)
+                            $asiento = DB::table('asientos')
+                                ->join('clases', 'asientos.clase_id', '=', 'clases.id')
+                                ->where('asientos.id', $pivotData->asiento_id)
+                                ->select('asientos.name as nombre_asiento', 'clases.name as nombre_clase')
+                                ->first();
+
+                            if ($asiento) {
+                                // Lo inyectamos dentro del pivot para que viaje limpio a Vue
+                                $vuelo->pivot->asiento_name = $asiento->nombre_asiento;
+                                $vuelo->pivot->clase_name = $asiento->nombre_clase;
+                            }
+                        } else {
+                            $vuelo->pivot->asiento_name = 'Sin Asignar';
+                            $vuelo->pivot->clase_name = 'Económica';
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    return response()->json($compras);
 }
 }

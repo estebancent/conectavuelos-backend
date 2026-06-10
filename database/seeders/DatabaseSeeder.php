@@ -16,14 +16,18 @@ class DatabaseSeeder extends Seeder
     public function run(): void
     {
          $this->call([
-            RoleSeeder::class,
-            AdminUserSeeder::class,
+            DataGeograficosVuelosSeeder::class, // 1. Base geográfica, aerolíneas y aviones
+            AsientoSeeder::class,               // 2. Asientos (requiere aviones y clases)
+            //VueloSeeder::class,                 // 3. Vuelos (requiere aeropuertos y aviones)
+            MetodoPagoSeeder::class,            // 4. Métodos de pago libres
+            RoleSeeder::class,                  // 5. Roles de usuario
+            UserSeeder::class,                  // 6. Usuarios y personas de prueba
         ]);
 
       //  User::factory()->create([
         //    'name' => 'Test User',
         //    'email' => 'test@example.com',
         //]);
-        
+
     }
 }

@@ -13,10 +13,11 @@ return new class extends Migration
     {
         Schema::create('vuelos', function (Blueprint $table) {
             $table->id(); // Laravel usa id por defecto
+            $table->string('codigo_vuelo', 10)->unique(); // Ej: "AV1234"
             $table->dateTime('fecha_salida');
             $table->dateTime('fecha_llegada');
             $table->integer('distancia_km');
-            $table->string('estado_vuelo');
+            $table->decimal('precio', 10, 2);
             $table->char('origen', 3);
             $table->char('destino', 3);
             $table->foreignId('avion_id')->constrained('aviones')->onDelete('restrict');

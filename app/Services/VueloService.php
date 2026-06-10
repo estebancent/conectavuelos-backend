@@ -7,36 +7,37 @@ use Carbon\Carbon;
 class VueloService
 {
     /**
-     * Responsabilidad: Aplicar criterios de filtrado sobre una colección de vuelos.
-     * Esta lógica es independiente de Laravel.
+     * Aplica criterios de filtrado comparando los Códigos IATA y las fechas del Mock.
      */
-    public function filtrarVuelos(array $vuelos, string $origen, string $destino, ?string $fecha)
+    public function filtrarVuelos(array $vuelos, string $origenIata, string $destinoIata, ?string $fecha)
     {
-        return collect($vuelos)->filter(function ($vuelo) use ($origen, $destino, $fecha) {
+        return collect($vuelos)->filter(function ($vuelo) use ($origenIata, $destinoIata, $fecha) {
 
-            // 1. Validar coincidencia de ruta (Normalización de strings)
-            $matchRuta = trim($vuelo['origen'] ?? '') === $origen &&
-                         trim($vuelo['destino'] ?? '') === $destino;
+            // 1. Validar coincidencia por CÓDIGO IATA (CNQ, AEP, etc.) en mayúsculas
+            $matchRuta = strtoupper(trim($vuelo['origen'] ?? '')) === strtoupper($origenIata) &&
+                         strtoupper(trim($vuelo['destino'] ?? '')) === strtoupper($destinoIata);
 
             if (!$matchRuta) {
                 return false;
             }
 
-            // 2. Validar coincidencia de fecha si el usuario la proporcionó
+            // 2. Validar coincidencia de fecha si viene desde el Front
             if ($fecha) {
                 try {
-                    // Usamos Carbon para normalizar formatos de fecha distintos
-                    $fechaVuelo = Carbon::parse($vuelo['salida'])->format('Y-m-d');
-                    if ($fechaVuelo !== $fecha) {
+                    // Normalizamos la fecha del JSON (2026-06-15 08:30:00 -> 2026-06-15)
+                    $fechaVuelo = Carbon::parse($vuelo['fecha_salida'])->format('Y-m-d');
+                    // Normalizamos la fecha que viene del Request por si tiene otro formato
+                    $fechaBusqueda = Carbon::parse($fecha)->format('Y-m-d');
+
+                    if ($fechaVuelo !== $fechaBusqueda) {
                         return false;
                     }
                 } catch (\Exception $e) {
-                    // Si la fecha del JSON es inválida, descartamos este vuelo en particular
                     return false;
                 }
             }
 
             return true;
-        })->values(); // Reindexar el array para el JSON final
+        })->values();
     }
 }

@@ -28,6 +28,7 @@ class DataGeograficosVuelosSeeder extends Seeder
             ['id' => 10, 'name' => 'Neuquén', 'pais_id' => 1],
             ['id' => 11, 'name' => 'Chubut', 'pais_id' => 1],
             ['id' => 12, 'name' => 'Tierra del Fuego', 'pais_id' => 1],
+            ['id' => 13, 'name' => 'Chaco', 'pais_id' => 1],
         ]);
 
         // 3. CIUDADES
@@ -45,6 +46,7 @@ class DataGeograficosVuelosSeeder extends Seeder
             ['id' => 11, 'name' => 'Neuquén', 'provincia_id' => 10],
             ['id' => 12, 'name' => 'Puerto Madryn', 'provincia_id' => 11],
             ['id' => 13, 'name' => 'Ushuaia', 'provincia_id' => 12],
+            ['id' => 14, 'name' => 'Resistencia', 'provincia_id' => 13],
         ]);
 
         // 4. AEROPUERTOS (Datos legales IATA )
@@ -62,6 +64,7 @@ class DataGeograficosVuelosSeeder extends Seeder
             ['cod_iata' => 'NQN', 'name' => 'Aeropuerto Int. Presidente Perón', 'ciudad_id' => 11],
             ['cod_iata' => 'PMY', 'name' => 'Aeropuerto El Tehuelche', 'ciudad_id' => 12],
             ['cod_iata' => 'USH', 'name' => 'Aeropuerto Int. Malvinas Argentinas', 'ciudad_id' => 13],
+            ['cod_iata' => 'RES', 'name' => 'Aeropuerto Int. Resistencia', 'ciudad_id' => 14],
         ]);
 
         // 5. AEROLÍNEAS
@@ -76,6 +79,18 @@ class DataGeograficosVuelosSeeder extends Seeder
             ['id' => 1, 'name' => 'Económica'],
             ['id' => 2, 'name' => 'Business'],
             ['id' => 3, 'name' => 'PrimeraClase'],
+        ]);
+        // 7. AVIONES (relacionados con aerolíneas, para que el seeder de vuelos no falle)
+        DB::table('aviones')->insert([
+            // Aviones de Aerolíneas Argentinas (Id: 1)
+            ['id' => 1, 'modelo' => 'Boeing 737-800', 'aerolinea_id' => 1],
+            ['id' => 2, 'modelo' => 'Embraer E190', 'aerolinea_id' => 1],
+
+            // Aviones de FlyBondi (Id: 2)
+            ['id' => 3, 'modelo' => 'Boeing 737-800', 'aerolinea_id' => 2],
+
+            // Aviones de JetSmart (Id: 3)
+            ['id' => 4, 'modelo' => 'Airbus A320-200', 'aerolinea_id' => 3],
         ]);
     }
 }

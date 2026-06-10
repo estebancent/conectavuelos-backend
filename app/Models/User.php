@@ -6,21 +6,18 @@ use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Foundation\Auth\User as Authenticatable;
 use Illuminate\Notifications\Notifiable;
 use Illuminate\Support\Str;
-use Illuminate\Database\Eloquent\SoftDeletes;
 use Laravel\Sanctum\HasApiTokens;
 
 class User extends Authenticatable
 {
- use HasApiTokens, HasFactory, Notifiable, SoftDeletes;
- // En el modelo User.php
-protected $with = ['role'];
+    use HasApiTokens, HasFactory, Notifiable;
+
+    protected $with = ['role', 'persona']; // Agregamos persona al eager loading
+
     protected $fillable = [
-        'name',
-        'email',
+        'name',       // Actúa como nombre_usuario
         'password',
-        'phone',
-        'dni',
-        'address',
+        'persona_id',
         'role_id',
         'is_active',
     ];
@@ -33,18 +30,25 @@ protected $with = ['role'];
     protected function casts(): array
     {
         return [
-            'email_verified_at' => 'datetime',
-            'password' => 'hashed', // 🔥 auto hash
+            'password' => 'hashed', // 🔥 Auto-hashea la contraseña automáticamente
             'is_active' => 'boolean',
         ];
     }
 
     /**
-     * 🔗 RELACIÓN: User pertenece a un Role
+     * 🔗 RELACIÓN: Un Usuario pertenece a una Persona
+     */
+    public function persona()
+    {
+        return $this->belongsTo(Persona::class, 'persona_id');
+    }
+
+    /**
+     * 🔗 RELACIÓN: Un Usuario pertenece a un Role
      */
     public function role()
     {
-        return $this->belongsTo(Role::class);
+        return $this->belongsTo(Role::class, 'role_id');
     }
 
     /**
@@ -60,26 +64,9 @@ protected $with = ['role'];
     }
 
     /**
-     * 🔐 Verificar si es admin
+     * 🔐 Roles Helpers
      */
-    public function isAdmin(): bool
-    {
-        return $this->role?->name === 'admin';
-    }
-
-    /**
-     * 👨‍💼 Verificar si es empleado
-     */
-    public function isEmployee(): bool
-    {
-        return $this->role?->name === 'employee';
-    }
-
-    /**
-     * 👤 Verificar si es cliente
-     */
-    public function isClient(): bool
-    {
-        return $this->role?->name === 'client';
-    }
+    public function isAdmin(): bool { return $this->role?->name === 'admin'; }
+    public function isEmployee(): bool { return $this->role?->name === 'employee'; }
+    public function isClient(): bool { return $this->role?->name === 'client'; }
 }

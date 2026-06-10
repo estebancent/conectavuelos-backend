@@ -11,22 +11,18 @@ return new class extends Migration
      */
     public function up(): void
     {
-        Schema::create('users', function (Blueprint $table) {
-            $table->id();
-            $table->string('name');
-            $table->string('email')->unique();
-            $table->timestamp('email_verified_at')->nullable();
+       Schema::create('users', function (Blueprint $table) {
+            $table->id(); // Actúa como id_usuario
+            $table->string('name')->unique(); // nombre_usuario en tu DER
             $table->string('password');
-          // --- Campos Informativos de usuarios---
-            $table->string('phone', 20)->nullable();
-            $table->string('dni', 20)->unique()->nullable();
-            $table->string('address', 255)->nullable();
-            
-            // Sistema de Roles simple: 'admin', 'client'
-            $table->foreignId('role_id')->nullable()->constrained()->restrictOnDelete()->index();
+
+            // Relación 1 a 1 con Persona (unique garantiza que una persona tenga un solo usuario)
+            $table->foreignId('persona_id')->unique()->constrained('personas')->restrictOnDelete();
+
+            // Relación con Rol
+            $table->foreignId('role_id')->constrained('roles')->restrictOnDelete();
+
             $table->boolean('is_active')->default(true);
-            $table->softDeletes();
-            // -----------------------------------------------------------
             $table->rememberToken();
             $table->timestamps();
         });
@@ -55,6 +51,6 @@ return new class extends Migration
         Schema::dropIfExists('sessions');
         Schema::dropIfExists('password_reset_tokens');
         Schema::dropIfExists('users');
-        
+
     }
 };
