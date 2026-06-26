@@ -4,29 +4,25 @@ namespace App\Services;
 
 use App\Models\Reserva;
 
+use Illuminate\Support\Facades\DB;
+
 class ReservaService {
 
-    /**
-     * Crea la cabecera de la reserva vinculada al comprador autenticado
-     * @param int $idComprador
-     * @return Reserva
-     */
     public function crearCabecera(int $idComprador): Reserva {
         return Reserva::create([
-            'persona_id'    => $idComprador,  // ◄--- CORREGIDO: Según pgAdmin es persona_id
-            'fecha_reserva' => now(),         // Coincide con tu columna timestamp
-            'estado'        => 'pendiente'    // Coincide con tu columna character varying
+            'persona_id'    => $idComprador,
+            'fecha_reserva' => now(),
+            'estado'        => 'pendiente'
         ]);
     }
 
-    /**
-     * Cambia el estado de la reserva a confirmada una vez aprobado el pago
-     * @param Reserva $reserva
-     * @return void
-     */
     public function confirmarReserva(Reserva $reserva): void {
-        $reserva->update([
-            'estado' => 'confirmada' // Cambia el estado en la base de datos
+        // ➔ INVOCAMOS EL PROCEDIMIENTO ALMACENADO CON CALL
+        DB::statement('CALL confirmar_reserva_proc(?)', [
+            $reserva->id
         ]);
+
+        // ➔ REFRESCAMOS EL MODELO: Sincroniza el estado en la memoria de Laravel
+        $reserva->refresh();
     }
 }

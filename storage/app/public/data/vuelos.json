@@ -9,14 +9,7 @@
     "precio": 185000.00,
     "avion_id": 1,
     "distancia_km": 800,
-    "aerolinea": "Aerolíneas Argentinas",
-    "asientos": [
-      { "id": 1, "name": "1A", "clase": "Ejecutiva" },
-      { "id": 2, "name": "1B", "clase": "Ejecutiva" },
-      { "id": 3, "name": "3A", "clase": "Económica" },
-      { "id": 4, "name": "3B", "clase": "Económica" },
-      { "id": 5, "name": "3C", "clase": "Económica" }
-    ]
+    "aerolinea": "Aerolíneas Argentinas"
   },
   {
     "id": 2,
@@ -28,11 +21,6 @@
     "precio": 152000.00,
     "avion_id": 2,
     "distancia_km": 800,
-    "aerolinea": "Flybondi",
-    "asientos": [
-      { "id": 6, "name": "1A", "clase": "Económica" },
-      { "id": 7, "name": "1B", "clase": "Económica" },
-      { "id": 8, "name": "2A", "clase": "Económica" }
-    ]
+    "aerolinea": "Flybondi"
   }
 ]

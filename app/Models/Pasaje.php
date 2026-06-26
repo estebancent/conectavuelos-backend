@@ -28,6 +28,7 @@ class Pasaje extends Model
         'precio_total_pasaje',
         'fecha_emision'
     ];
+
    protected $primaryKey = 'id';
 
     // Relación con los Pasajes emitidos en esta compra

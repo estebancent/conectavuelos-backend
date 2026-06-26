@@ -140,12 +140,11 @@ class ReservaVueloTest extends TestCase
             ]
         ];
 
-        $response = $this->postJson('/api/reservas', $payload);
+       $response = $this->postJson('/api/reservas', $payload);
 
-        // En tests/Feature/ReservaVueloTest.php
-          $response->assertStatus(422)
-         ->assertJsonPath('success', false)
-         ->assertJsonFragment(['error_real_bd' => 'Asiento ya reservado, registre otro asiento.']); // ➔ Modificado acá
+        $response->assertStatus(422)
+                 ->assertJsonPath('success', false)
+                 ->assertJsonFragment(['error_real_bd' => 'Asiento no disponible, seleccione otro asiento.']); // ◄--- Revisá que diga exactamente esto
 
     }
 }
